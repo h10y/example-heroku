@@ -1,2 +1,1 @@
-# example-heroku
-Heroku Deployment Example
+# Heroku Example
